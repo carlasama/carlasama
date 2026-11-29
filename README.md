@@ -2,8 +2,6 @@
 
 ## `> whoami`
 
-<img align="right" src="assets/avatar.svg" width="170" alt="Hooded figure, pixel art"/>
-
 ```bash
 ┌──(carla㉿realm)-[~]
 └─$ whoami
@@ -14,11 +12,16 @@ Software Developer II @ Tray
 ┌──(carla㉿realm)-[~]
 └─$
 ```
+<!-- Ghost from "Gothicvania Patreon's Collection" by ansimuz, CC0: https://opengameart.org/content/gothicvania-patreons-collection -->
+<img align="right" src="assets/ghost.svg" width="128" alt="Pixel art hooded ghost"/>
+
 Software Developer with **5+ years** building and evolving web applications in the **e-commerce, telecom and education** sectors.
 
 Working mainly with **TypeScript, JavaScript and PHP**, across front end and back end, with a focus on micro-frontends, reusable components and design systems.
 
 Outside work, interested in **game development** and **art** — my portfolio is a pixel-art RPG.
+
+<br clear="right"/>
 
 ```yaml
 name: Carla Samaniego
