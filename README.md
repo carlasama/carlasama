@@ -138,6 +138,4 @@ sectors:
 
 **— Carla**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&color=0:8b6cf0,100:1b1826&height=70" />
-
 </div>
