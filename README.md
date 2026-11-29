@@ -2,7 +2,7 @@
 
 ## `> whoami`
 
-<img align="right" src="assets/avatar.svg" width="192" alt="Hooded figure, pixel art"/>
+<img align="right" src="assets/avatar.svg" width="170" alt="Hooded figure, pixel art"/>
 
 ```bash
 ┌──(carla㉿realm)-[~]
