@@ -1,5 +1,5 @@
 <!-- Ghost in assets/dialog.svg from "Gothicvania Patreon's Collection" by ansimuz, CC0: https://opengameart.org/content/gothicvania-patreons-collection -->
-<a href="https://carlasama.space"><img src="assets/dialog.svg" width="100%" alt="A hooded ghost in an RPG dialog box says: Oh, a visitor! Carla’s realm lies beyond this link..."/></a>
+<img src="assets/dialog.svg" width="100%" alt="A hooded ghost in an RPG dialog box says: Oh, a visitor! Welcome to Carla’s corner of GitHub."/>
 
 ## `> whoami`
 
