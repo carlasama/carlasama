@@ -1,9 +1,7 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Metamorphous&size=28&duration=1800&pause=100000&color=B69AFF&vCenter=true&repeat=false&width=520&height=50&lines=Hello%20there!)](https://carlasama.space)
+<!-- Ghost in assets/dialog.svg from "Gothicvania Patreon's Collection" by ansimuz, CC0: https://opengameart.org/content/gothicvania-patreons-collection -->
+[![A hooded ghost in an RPG dialog box says: Oh, a visitor! Carla’s realm lies beyond this link...](assets/dialog.svg)](https://carlasama.space)
 
 ## `> whoami`
-
-<!-- Ghost from "Gothicvania Patreon's Collection" by ansimuz, CC0: https://opengameart.org/content/gothicvania-patreons-collection -->
-<img align="right" src="assets/ghost.svg" height="170" alt="Pixel art hooded ghost"/>
 
 ```bash
 ┌──(carla㉿realm)-[~]
