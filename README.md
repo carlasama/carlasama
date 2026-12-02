@@ -1,5 +1,5 @@
 <!-- Ghost in assets/dialog.svg from "Gothicvania Patreon's Collection" by ansimuz, CC0: https://opengameart.org/content/gothicvania-patreons-collection -->
-[![A hooded ghost in an RPG dialog box says: Oh, a visitor! Carla’s realm lies beyond this link...](assets/dialog.svg)](https://carlasama.space)
+<a href="https://carlasama.space"><img src="assets/dialog.svg" width="100%" alt="A hooded ghost in an RPG dialog box says: Oh, a visitor! Carla’s realm lies beyond this link..."/></a>
 
 ## `> whoami`
 
@@ -18,7 +18,7 @@ Software Developer with **5+ years** building and evolving web applications in t
 
 Working mainly with **TypeScript, JavaScript and PHP**, across front end and back end, with a focus on micro-frontends, reusable components and design systems.
 
-Outside work, interested in **game development** and **art** — my portfolio is a pixel-art RPG.
+Outside work, interested in **game development** and **art**.
 
 ---
 
